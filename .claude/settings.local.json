@@ -4,7 +4,9 @@
       "Bash(git lfs install:*)",
       "Bash(git lfs track:*)",
       "Bash(git reset:*)",
-      "Bash(git add:*)"
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git push:*)"
     ],
     "deny": [],
     "ask": []
